@@ -9,7 +9,7 @@
     };
   };
 
-  outputs = { self, nixpkgs, }:
+  outputs = { self, nixpkgs, flake-compat}:
     with import nixpkgs { system = "x86_64-linux"; };
     let
       vosk-bin = pkgs.callPackage (import ./pkgs/vosk-bin.nix) { };
